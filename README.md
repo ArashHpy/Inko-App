@@ -47,16 +47,14 @@ kostet Zeit, und ein abgelaufenes Rezept fällt oft zu spät auf.
 ## Datenschutz
 
 - Rezepte bleiben in dem Ordner, den Sie festlegen, zum Beispiel auf Ihrem
-  eigenen Server. Die INKO App lädt sie nicht in eine Cloud.
-- Die Texterkennung läuft auf dem PC, nicht über einen Online-Dienst.
-- Unterschriften werden verschlüsselt gespeichert.
+  eigenen Server. Die INKO App lädt sie NICHT in eine Cloud.
+- Die Texterkennung läuft auf dem PC, NICHT über einen Online-Dienst.
 - Updates werden vor der Installation anhand einer digitalen Signatur geprüft.
 
 ## Voraussetzungen
 
 - Windows-PC
 - Drucker mit DIN-A6-Papier
-- Scanner mit Windows-Treiber (WIA)
 - Für mehrere Arbeitsplätze: gemeinsamer Ordner im Netzwerk
 
 Die INKO App startet aus einem Ordner und bringt alles Nötige mit. Eine
@@ -71,7 +69,7 @@ weiterentwickelt.
 
 Sie möchten die INKO App in Ihrer Apotheke testen?
 
-**Kontakt:** [Name] · [E-Mail] · [Telefon]
+**Kontakt:** [Hossein Hpy] · [hossein.hpy@outlook.de]
 
 ## Lizenz
 
